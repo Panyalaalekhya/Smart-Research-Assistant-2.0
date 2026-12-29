@@ -243,7 +243,27 @@ streamlit run app_v2.py
 The application will start locally in your browser.
 
 ---
+## ⚙️ Automated Testing & Dependency Management
 
+This project uses GitHub automation to maintain code quality and keep dependencies updated.
+
+### Continuous Integration
+- GitHub Actions runs automated tests to validate project changes.
+- The workflow helps detect issues during development.
+
+### Automated Dependency Updates
+- Dependabot checks Python dependencies weekly.
+- GitHub Actions dependencies are also checked weekly.
+- Python minor and patch updates are grouped into pull requests.
+- Eligible minor and patch updates can be merged automatically after checks pass.
+- Major dependency updates are reviewed and merged manually to reduce compatibility risks.
+
+### Maintenance Benefits
+- Reduces manual dependency maintenance.
+- Helps identify outdated packages.
+- Improves project reliability.
+- Keeps important dependency changes under review.
+  
 ## 🎯 Project Objective
 
 The objective of Smart Research Assistant 2.0 is to transform traditional research workflows into an intelligent, structured, and efficient experience.
