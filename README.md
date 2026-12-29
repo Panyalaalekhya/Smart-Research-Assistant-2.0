@@ -76,7 +76,65 @@ Explore the live application and experience its AI-powered research capabilities
 
 ## 🖥️ Application Preview
 
-\<!-- Add your application screenshots here as you upload them to the repository. -->
+<p align="center">
+  <img src="assets/Screenshot%202026-12-29%20091026.png" width="850" alt="Application Screenshot 1">
+</p>
+
+<p align="center">
+  <img src="assets/Screenshot%202026-12-29%20091628.png" width="850" alt="Application Screenshot 2">
+</p>
+
+<p align="center">
+  <img src="assets/Screenshot%202026-12-29%20091937.png" width="850" alt="Application Screenshot 3">
+</p>
+
+<p align="center">
+  <img src="assets/Screenshot%202026-12-29%20091958.png" width="850" alt="Application Screenshot 4">
+</p>
+
+<p align="center">
+  <img src="assets/Screenshot%202026-12-29%20092032.png" width="850" alt="Application Screenshot 5">
+</p>
+
+<p align="center">
+  <img src="assets/Screenshot%202026-12-29%20092128.png" width="850" alt="Application Screenshot 6">
+</p>
+
+<p align="center">
+  <img src="assets/Screenshot%202026-12-29%20092350.png" width="850" alt="Application Screenshot 7">
+</p>
+
+<p align="center">
+  <img src="assets/Screenshot%202026-12-29%20092408.png" width="850" alt="Application Screenshot 8">
+</p>
+
+<p align="center">
+  <img src="assets/Screenshot%202026-12-29%20092425.png" width="850" alt="Application Screenshot 9">
+</p>
+
+<p align="center">
+  <img src="assets/Screenshot%202026-12-29%20100409.png" width="850" alt="Application Screenshot 10">
+</p>
+
+<p align="center">
+  <img src="assets/Screenshot%202026-12-29%20100651.png" width="850" alt="Application Screenshot 11">
+</p>
+
+<p align="center">
+  <img src="assets/Screenshot%202026-12-29%20100706.png" width="850" alt="Application Screenshot 12">
+</p>
+
+<p align="center">
+  <img src="assets/Screenshot%202026-12-29%20100720.png" width="850" alt="Application Screenshot 13">
+</p>
+
+<p align="center">
+  <img src="assets/Screenshot%202026-12-29%20100954.png" width="850" alt="Application Screenshot 14">
+</p>
+
+<p align="center">
+  <img src="assets/Screenshot%202026-12-29%20101010.png" width="850" alt="Application Screenshot 15">
+</p>
 
 ---
 
