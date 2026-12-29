@@ -263,14 +263,14 @@ This project uses GitHub automation to maintain code quality and keep dependenci
 - Helps identify outdated packages.
 - Improves project reliability.
 - Keeps important dependency changes under review.
-  
+
 ## 🎯 Project Objective
 
-The objective of Smart Research Assistant 2.0 is to transform traditional research workflows into an intelligent, structured, and efficient experience.
+The objective of **Smart Research Assistant 2.0** is to modernize traditional research workflows through an intelligent, AI-powered platform that makes information discovery, analysis, and knowledge exploration more structured and efficient.
 
-By integrating AI-powered research, evidence analysis, knowledge visualization, and research gap identification, the platform aims to help users move beyond information collection toward meaningful knowledge discovery.
+The platform integrates AI-driven research, evidence evaluation, claim verification, knowledge graph visualization, and research gap identification to help users move beyond basic information retrieval toward deeper insights and informed decision-making.
 
----
+By combining intelligent automation with interactive analytical tools, Smart Research Assistant 2.0 aims to simplify complex research processes, improve information understanding, and transform scattered information into meaningful, actionable knowledge.
 
 ## 👩‍💻 Developer
 
