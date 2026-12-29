@@ -153,16 +153,16 @@ Explore the live application and experience its AI-powered research capabilities
 
 ## 🏗️ Project Architecture
 
+## 🏗️ Project Architecture
+
 ```text
 Smart-Research-Assistant-2.0/
 │
-├── agents/
-│   └── Research and AI processing modules
+├── agents/                 # Research and AI processing modules
 │
-├── components/
-│   └── Reusable UI components
+├── components/             # Reusable UI components
 │
-├── pages/
+├── pages/                  # Application pages
 │   ├── home.py
 │   ├── new_research.py
 │   ├── research_history.py
@@ -171,35 +171,33 @@ Smart-Research-Assistant-2.0/
 │   ├── research_gaps.py
 │   └── settings.py
 │
-├── styles/
-│   └── Application styling
+├── styles/                 # Application styling
 │
-├── .github/
-│   └── Workflows and dependency automation
+├── .github/                # Workflows and dependency automation
 │
-├── .streamlit/
-│   └── Streamlit configuration
+├── .streamlit/             # Streamlit configuration
 │
-├── app_v2.py
+├── app_v2.py               # Main application entry point
 ├── app.py
 ├── requirements.txt
 ├── .gitignore
 └── README.md
 ```
 
----
-
 ## ⚙️ Local Installation & Setup
 
-Follow these steps to run the project on your local machine.
+Follow these steps to run Smart Research Assistant 2.0 on your local machine.
+
+### Prerequisites
+- Python 3.11
+- Git
+- Groq API key
+- Tavily API key
 
 ### 1. Clone the repository
 
 ```bash
 git clone https://github.com/Panyalaalekhya/Smart-Research-Assistant-2.0.git
-```
-
-```bash
 cd Smart-Research-Assistant-2.0
 ```
 
@@ -220,6 +218,7 @@ python -m venv .venv
 ### 4. Install dependencies
 
 ```bash
+python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
@@ -232,6 +231,8 @@ GROQ_API_KEY = "your_groq_api_key"
 TAVILY_API_KEY = "your_tavily_api_key"
 ```
 
+Obtain your API keys from the respective service providers.
+
 **Security Note:** Never upload API keys, credentials, or sensitive configuration files to GitHub.
 
 ### 6. Launch the application
@@ -240,8 +241,7 @@ TAVILY_API_KEY = "your_tavily_api_key"
 streamlit run app_v2.py
 ```
 
-The application will start locally in your browser.
-
+The application will start locally and open in your default browser.
 ---
 ## ⚙️ Automated Testing & Dependency Management
 
@@ -271,6 +271,16 @@ The objective of **Smart Research Assistant 2.0** is to modernize traditional re
 The platform integrates AI-driven research, evidence evaluation, claim verification, knowledge graph visualization, and research gap identification to help users move beyond basic information retrieval toward deeper insights and informed decision-making.
 
 By combining intelligent automation with interactive analytical tools, Smart Research Assistant 2.0 aims to simplify complex research processes, improve information understanding, and transform scattered information into meaningful, actionable knowledge.
+
+## ⚠️ Responsible AI & Usage
+
+Smart Research Assistant 2.0 uses AI models and web search services to support research and knowledge discovery.
+
+- AI-generated summaries and analyses may contain inaccuracies.
+- Always verify important claims using the original cited sources.
+- Evaluate source credibility before relying on research findings.
+- API availability, usage limits, and response quality depend on the service providers.
+- This platform is designed to assist research, not replace independent judgment or expert review.
 
 ## 👩‍💻 Developer
 
